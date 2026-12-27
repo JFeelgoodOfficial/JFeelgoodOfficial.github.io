@@ -22,7 +22,7 @@ Headless checks (Playwright + the pre-installed Chromium at `/opt/pw-browsers/�
 - Gallery, without a mouse: Tab to ENTER, Space, Space again on STEP INSIDE; then the left/right arrows must change `walker.heading` and W must move the walker with the pointer released. `?diag` exposes `window.__debug` without the debug shortcuts, which is how to drive the real entry path headless. Open a work with E: focus must land on the close button, stay inside under Tab, and Esc must close it.
 - Gallery, texture churn: stand at `?debug=at:west`, call `frame()` every 260 ms for a hundred scans and count requests per image URL. None may be requested twice.
 - Classic: full-page screenshots at 1440 and 390 wide; every nav `#anchor` must exist; every `<script type="application/ld+json">` must `JSON.parse`.
-- All three pages: no request may go to a third-party origin (fonts and analytics are gone; the only outbound links are Stripe and minicuration, both user-initiated), and no request may 404 — `archives.html` builds its grid from `content.js`, so a bad path there is 185 broken images.
+- All three pages: no request may go to a third-party origin (fonts and analytics are gone; the only outbound links are to minicuration and the other project sites, all user-initiated), and no request may 404 — `archives.html` builds its grid from `content.js`, so a bad path there is 185 broken images.
 
 Do not commit screenshots or scratch scripts into the repo.
 
@@ -79,7 +79,7 @@ Add its x-range to `PLAN`, a `PLACES` entry (used by `?debug=at:` and the compas
 
 - Structure is `<p class="thought">` + `<section id="…">` pairs. The thought is copy (a provocation about the coming section), not a heading; the section's small uppercase `h2` is the real heading. Don't turn thoughts into `h*` elements.
 - Sections in order: hero, featured, gallery, archives-promo, selfwork, books, collect, iexploreart, nova7, story, about. New project = one thought + one section using the shared `.project-grid` layout and an image in `assets/images/projects/` (1400px WebP, descriptive alt).
-- Never touch the commerce plumbing without checking the minicuration repo: Stripe hrefs, `data-buy-slug`, `data-stock-slug`, and the stock fetch script.
+- Never touch the commerce plumbing without checking the minicuration repo: the buy hrefs (each card's product page on minicuration.com, which has the cart; the old Stripe Payment Links are retired), `data-buy-slug`, `data-stock-slug`, the stock fetch script, and every price shown — prices are set in that repo's `api/_catalog.js` and only mirrored here (classic Collect, hero and featured buttons, JSON-LD in `classic.html` and `index.html`, `content.js`/`art.js`/`world.js`, `archives.html`, `llms.txt`).
 - Carousel data (featured, story, selfwork) is duplicated in `classic.html` and `gallery/js/content.js`; keep the two in sync.
 
 ## Journal (`journal/`)

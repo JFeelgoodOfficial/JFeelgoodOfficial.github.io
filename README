@@ -58,9 +58,9 @@ Derivatives were generated with Pillow or sharp (resize + WebP). When adding a p
 
 ## Commerce
 
-The Collect section sells limited-edition art cards (editions of 50, $23) fulfilled by the sister site minicuration.com:
+The Collect section sells limited-edition art cards (editions of 50; $10, Sweet Dreams $8) fulfilled by the sister site minicuration.com:
 
-- Buy buttons are Stripe Payment Links (one per design) with `?client_reference_id=jfeelgood` for sales attribution in Stripe.
+- Buy buttons link to each card's product page on minicuration.com (`/shop/<slug>.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect`), where its cart takes the order. The per-design Stripe Payment Links this site used to link to are retired (see the minicuration README). Prices shown here mirror `api/_catalog.js` in that repo; change them there first.
 - Live availability ("X of 50 claimed") is fetched from `https://minicuration.com/api/stock`; that endpoint allowlists this site's origins for CORS. If the fetch fails, static "Limited edition of 50" text remains.
 - Product data (names, slugs, payment links) must match the minicuration repo (`api/webhook.js` is the canonical map there).
 

@@ -23,7 +23,7 @@ export const FEATURED = [
     body: ['A transparent princess on stage, framed by chaotic color. An exploration of authenticity, performance, and the cost of being who others expect instead of who you are.'],
     img: 'assets/images/opt/veritas.webp',
     alt: 'Veritas painting by JFeelgood',
-    buyUrl: 'https://buy.stripe.com/bJecMY9GD3yMdxA6rwaVa09?client_reference_id=jfeelgood',
+    buyUrl: 'https://minicuration.com/shop/veritas.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect',
   },
   {
     title: 'Path of Privilege',
@@ -38,7 +38,7 @@ export const FEATURED = [
     body: ['A piece built to be a breathing space – simple forms, mindful mark-making, and a soft place for your attention to land when the rest of life is loud.'],
     img: 'assets/images/opt/A Simple Meditation.webp',
     alt: 'A Simple Meditation painting by JFeelgood',
-    buyUrl: 'https://buy.stripe.com/00wcMY4mj2uI2SWaHMaVa06?client_reference_id=jfeelgood',
+    buyUrl: 'https://minicuration.com/shop/a-simple-meditation.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect',
   },
 ];
 
@@ -107,20 +107,21 @@ export const BOOKS = [
     buyUrl: 'https://a.co/d/00Z3mt2Q', buyLabel: 'Get on Amazon' },
 ];
 
-// Collectible cards ($23, edition of 50). `slug` feeds the live-stock lookup.
+// Collectible cards (edition of 50; $10, Sweet Dreams $8 — prices mirror
+// api/_catalog.js in the minicuration repo, which is where they are set). `slug` feeds the live-stock lookup.
 export const CARDS = [
   { title: 'Dreamfall', slug: 'dreamfall', img: 'assets/images/cards/dreamfall.webp',
-    buyUrl: 'https://buy.stripe.com/aFa5kwbOLedqfFI5nsaVa0k?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/dreamfall.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
   { title: 'Dream Mountain', slug: 'dream-mountain', img: 'assets/images/cards/dream-mountain.webp',
-    buyUrl: 'https://buy.stripe.com/5kQ7sEaKH3yM514dTYaVa03?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/dream-mountain.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
   { title: 'Sky Miles', slug: 'sky-miles', img: 'assets/images/cards/sky-miles.webp',
-    buyUrl: 'https://buy.stripe.com/3cIcMY9GD0mA79c6rwaVa04?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/sky-miles.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
   { title: 'A Simple Meditation', slug: 'a-simple-meditation', img: 'assets/images/cards/a-simple-meditation.webp',
-    buyUrl: 'https://buy.stripe.com/00wcMY4mj2uI2SWaHMaVa06?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/a-simple-meditation.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
   { title: 'Veritas', slug: 'veritas', img: 'assets/images/cards/veritas.webp',
-    buyUrl: 'https://buy.stripe.com/bJecMY9GD3yMdxA6rwaVa09?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/veritas.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
   { title: 'Sweet Dreams', slug: 'sweet-dreams', img: 'assets/images/cards/sweet-dreams.webp',
-    buyUrl: 'https://buy.stripe.com/dRm3co6ur9XabpsdTYaVa0e?client_reference_id=jfeelgood' },
+    buyUrl: 'https://minicuration.com/shop/sweet-dreams.html?utm_source=jfeelgood&utm_medium=referral&utm_campaign=collect' },
 ];
 
 export const LINKS = {

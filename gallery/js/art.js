@@ -134,7 +134,7 @@ export function createArt(scene, mats, renderer, opts = {}) {
           showCard({
             kicker: work.kicker || o.kicker, title: work.title, meta: work.meta, body: work.body,
             img: work.img || work.full, alt: work.alt, w: work.w, h: work.h,
-            actions: work.actions || (work.buyUrl ? [{ label: work.buyLabel || 'Own it as a card — $23', href: work.buyUrl }] : []),
+            actions: work.actions || (work.buyUrl ? [{ label: work.buyLabel || 'Own it as a card — $10', href: work.buyUrl }] : []),
           });
         } else {
           showViewer({

@@ -209,7 +209,7 @@ function setupCases() {
         pos, radius: 3.2, prompt: '<b>E</b> — limited-edition cards',
         action: () => showCard({
           kicker: 'Collect', title: 'Limited-edition art cards',
-          meta: '2.5″ × 3.5″ · magnetic acrylic case · editions of 50 · $23',
+          meta: '2.5″ × 3.5″ · magnetic acrylic case · editions of 50 · $10, Sweet Dreams $8',
           body: ['Six paintings, reproduced as museum-quality art cards and sealed in a magnetic acrylic display case with easel. Strictly numbered editions of fifty per design, no reprints. Fulfilled by minicuration.'],
           img: CARDS[0].img, alt: 'Dreamfall limited edition art card',
           actions: CARDS.map((k) => ({ label: k.title, href: k.buyUrl })).concat([{ label: 'minicuration.com', href: LINKS.minicuration, ghost: true }]),
