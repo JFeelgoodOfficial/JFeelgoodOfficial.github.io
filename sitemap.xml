@@ -9,7 +9,7 @@
   </url>
   <url>
     <loc>https://jfeelgood.com/classic.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -47,14 +47,26 @@
   </url>
   <url>
     <loc>https://jfeelgood.com/archives.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jfeelgood.com/llms.txt</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://jfeelgood.com/journal/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jfeelgood.com/journal/chelsea-contemporary.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

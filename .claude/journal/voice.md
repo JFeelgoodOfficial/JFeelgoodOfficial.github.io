@@ -1,3 +1,11 @@
 # Blurbs from the artist
 
-Samples he has sent of how the paintings felt to make. None yet.
+His own words about works, as sent (2026-12-27). They are in `works.json` as each work's `note`; read those five before writing a new entry, for how plainly he talks about a painting: what he was feeling, what was going on, a dry joke, no grand claims.
+
+Things to carry over from them:
+
+- He says outright that he paints a feeling "as simply as possible, for production time's sake", and that this is true of much of his work. He is unprecious about process.
+- Satire with the corners turned down ("a great ad for REI"), and he names it as a mood he was in, not a position.
+- He admits what a painting cost him and what it didn't fix (imposter syndrome late in a career; a portrait that never sold).
+- "alas we are all businessmen": he includes himself in whatever he criticizes.
+- A private person he names in a note appears in the published entry by first name only.

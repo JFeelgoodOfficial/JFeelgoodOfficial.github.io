@@ -4,7 +4,8 @@
 
 - `works.json` — the ledger. One line per work (195: the 199 hangings less the four that hang twice). `note` is the artist's own line about the work; `status` is `waiting` (no note yet), `ready` (note in, not written) or `published`.
 - `template.html` — the page every entry is built from.
-- `voice.md` — blurbs the artist has sent as samples of how the paintings felt to make. Read all of it before writing.
+- `voice.md` — what his own blurbs show about how he talks about a painting. Read it before writing.
+- `drafts/` — written entries waiting their turn. `release.py` — publishes the next one.
 
 ## The one rule that outranks the rest
 
@@ -34,23 +35,17 @@ Written as JFeelgood, first person, present and embodied.
 
 ## Releasing one
 
-1. Pick the first `ready` work in `works.json` order (or the one the artist asked for).
-2. Look at the image. Write the entry from `template.html` into `journal/<slug>.html`. Remove every `{{…}}`, every unused facts row and onward line, and the template comments.
-3. `journal/index.html`: add an `<li>` at the top of `#entries` (below), and delete the `#empty` paragraph. **First release only:** also delete the `noindex` line, add a Journal link to the `classic.html` nav and footer and to `archives.html`, and add the journal to `README` and to `CLAUDE.md`'s page list.
-4. Point the previous newest entry's pager `next` link at the new one.
-5. `sitemap.xml`: add the entry's URL with today's `lastmod`; bump `/journal/`. `llms.txt`: add a line under `## Journal`.
-6. `works.json`: set `status` to `published` and `published` to the date.
-7. Check (see `CLAUDE.md`): the page at 1440 and 390 wide, no request off-origin, no 404, both JSON-LD blocks parse, the image's `width`/`height` match the file, no `{{` left anywhere in `journal/`.
-8. Commit ("Journal: <Title>") and push to `main`. The owner approved direct publishing on 2026-12-27.
+Entries go out Monday, Wednesday and Friday, one per run, straight to `main` (the owner approved unreviewed publishing on 2026-12-27 and set the pace).
 
-```html
-<li><a href="/journal/SLUG.html">
-  <div class="thumb"><img src="/IMAGE" width="W" height="H" loading="lazy" decoding="async" alt="WHAT IS PAINTED. Painting by JFeelgood."></div>
-  <h2>TITLE</h2>
-  <p class="deck">DECK</p>
-  <time datetime="YYYY-MM-DD">Month D, YYYY</time>
-</a></li>
-```
+1. `python3 .claude/journal/release.py` from the repo root. It takes the first work that is `ready` **and** has a draft in `drafts/`, dates it today, moves it to `journal/<slug>.html`, lists it at the top of `journal/index.html`, points the previous newest entry forward to it, adds it to `sitemap.xml` and `llms.txt`, and marks it published. `NOTHING-READY` means stop: commit nothing.
+2. If works are `ready` but have no draft, write the draft first (below), then release.
+3. Check the new page and the index (see `CLAUDE.md`): 1440 and 390 wide, no request off-origin, no 404, JSON-LD parses, image `width`/`height` match the file, no `{{` left anywhere under `journal/`.
+4. Commit as `Journal: <Title>` and push to `main`.
+5. If fewer than three works are left `ready`, say so in the run's summary so the artist knows to send more notes.
+
+## Writing a draft
+
+When the artist sends a note for a work: put it in that work's `note` in `works.json` verbatim, set `status` to `ready`, look at the image, and write `drafts/<slug>.html` from `template.html` (or from a published entry, which is the same shape). Leave three tokens for the release script: `{{DATE}}`, `{{DATE_HUMAN}}`, `{{PAGER_PREV}}`. Remove every other `{{…}}`, every unused facts row and onward line, and the template comments. A draft is never written for a work without a note.
 
 ## Open items
 
