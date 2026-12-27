@@ -8,4 +8,4 @@ Things to carry over from them:
 - Satire with the corners turned down ("a great ad for REI"), and he names it as a mood he was in, not a position.
 - He admits what a painting cost him and what it didn't fix (imposter syndrome late in a career; a portrait that never sold).
 - "alas we are all businessmen": he includes himself in whatever he criticizes.
-- A private person he names in a note appears in the published entry by first name only.
+- A private person he names in a note is written by first name only, everywhere in the repo, the ledger included.
