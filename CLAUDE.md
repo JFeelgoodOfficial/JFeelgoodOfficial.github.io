@@ -82,6 +82,10 @@ Add its x-range to `PLAN`, a `PLACES` entry (used by `?debug=at:` and the compas
 - Never touch the commerce plumbing without checking the minicuration repo: Stripe hrefs, `data-buy-slug`, `data-stock-slug`, and the stock fetch script.
 - Carousel data (featured, story, selfwork) is duplicated in `classic.html` and `gallery/js/content.js`; keep the two in sync.
 
+## Journal (`journal/`)
+
+One essay per painting, in the artist's first person, at `/journal/<slug>.html`, listed newest-first in `journal/index.html` and styled by `journal/journal.css`. The workshop behind it is `.claude/journal/` (not deployed): `README.md` holds the voice rules and the release steps, `works.json` is the ledger of all 195 works, `template.html` is the page every entry is built from. Read that README before writing or releasing an entry. The rule that outranks the rest: an entry is written only for a work whose `note` the artist has filled in, and nothing about his life is invented. Journal pages use root-absolute paths (`/assets/…`, `/journal/journal.css`) because they sit one folder down.
+
 ## SEO / AEO — keep in sync on every content change
 
 - `llms.txt` describes the gallery, the projects, the paintings, series, books and cards. Update it whenever any of those change.
