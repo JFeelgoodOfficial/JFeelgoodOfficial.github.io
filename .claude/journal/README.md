@@ -49,6 +49,8 @@ When the artist sends a note for a work: put it in that work's `note` in `works.
 
 ## Open items
 
+- The artist is writing a note for each of the 185 archive works, in order, as one markdown file per painting (his words sit under "notes from artist:" or above the "Analysis (AI, not my words)" block; that analysis is machine-written, often wrong about what is painted, and is never a source). As of 2026-12-29 he had stopped at Gentrification, number 11 of 185, with Gentrification itself still to come, and said he would continue that week.
+
 - The 165 untitled archive works stay untitled, by the artist's decision (2026-12-27): their entries are headed "Untitled, No. 041" and so on. Do not invent titles for them.
 - Nine open-edition cards at minicuration.com carry names the archive does not (Reach, Little Wanderer, Summer Field, Hidden Grove, Moonsail, Tidewatcher, Awakening, Gilded Cage, Le Verbeux). They are untitled archive works here; which number is which has not been matched. When it is, give the work its title, slug and `card` in the ledger.
 - 119 archive images are 400px or smaller on their long side. Their entries show the image at its own size (`class="plate small"`), never stretched.
