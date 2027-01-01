@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://jfeelgood.com/journal/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -78,6 +78,12 @@
   <url>
     <loc>https://jfeelgood.com/journal/a-simple-meditation.html</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jfeelgood.com/journal/colossal-waste-of-time.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
